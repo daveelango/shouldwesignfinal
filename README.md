@@ -5,7 +5,8 @@ We ranked Pittsburgh neighborhoods from a renter’s perspective (as prospective
 ## Team
 
 - Dave Elango (dae151@pitt.edu)
-- Michael Plofchan (fill in)
+- Michael Plofchan (mvp88@pitt.edu)
+- Canvas group: Final Project Group 16
 
 ## Notebooks
 
